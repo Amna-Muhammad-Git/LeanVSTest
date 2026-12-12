@@ -1,0 +1,96 @@
+[
+  {
+    "id": "M0",
+    "description": "Control: correct code",
+    "lean_accepted": true,
+    "lean_caught": false,
+    "lean_error": "",
+    "lean_seconds": 5.8,
+    "python_all_passed": true,
+    "python_caught": false,
+    "python_failed_tests": [],
+    "python_summary": "8 passed in 1.86s",
+    "python_seconds": 2.5
+  },
+  {
+    "id": "M1",
+    "description": "Withdraw has no balance check",
+    "lean_accepted": false,
+    "lean_caught": true,
+    "lean_error": "/tmp/tmpfmerd5ci/Basic.lean:57:4: error: omega could not prove the goal:",
+    "lean_seconds": 0.6,
+    "python_all_passed": false,
+    "python_caught": true,
+    "python_failed_tests": [
+      "test_unit_withdraw_refused",
+      "test_prop_withdraw_nonneg"
+    ],
+    "python_summary": "2 failed, 6 passed in 1.23s",
+    "python_seconds": 1.5
+  },
+  {
+    "id": "M2",
+    "description": "Withdraw refuses exact balance (off by one)",
+    "lean_accepted": true,
+    "lean_caught": false,
+    "lean_error": "",
+    "lean_seconds": 0.6,
+    "python_all_passed": false,
+    "python_caught": true,
+    "python_failed_tests": [
+      "test_unit_withdraw_exact_balance"
+    ],
+    "python_summary": "1 failed, 7 passed in 1.69s",
+    "python_seconds": 1.9
+  },
+  {
+    "id": "M3",
+    "description": "Deposit subtracts instead of adding",
+    "lean_accepted": false,
+    "lean_caught": true,
+    "lean_error": "/tmp/tmpfn56oxy_/Basic.lean:36:2: error: type mismatch",
+    "lean_seconds": 0.6,
+    "python_all_passed": false,
+    "python_caught": true,
+    "python_failed_tests": [
+      "test_unit_deposit",
+      "test_unit_transfer",
+      "test_prop_deposit_nonneg",
+      "test_prop_transfer_conserves"
+    ],
+    "python_summary": "4 failed, 4 passed in 1.68s",
+    "python_seconds": 2.0
+  },
+  {
+    "id": "M4",
+    "description": "Transfer never debits the source",
+    "lean_accepted": false,
+    "lean_caught": true,
+    "lean_error": "/tmp/tmpkkbo2u_w/Basic.lean:71:4: error: type mismatch",
+    "lean_seconds": 0.6,
+    "python_all_passed": false,
+    "python_caught": true,
+    "python_failed_tests": [
+      "test_unit_transfer",
+      "test_prop_transfer_conserves"
+    ],
+    "python_summary": "2 failed, 6 passed in 3.76s",
+    "python_seconds": 4.2
+  },
+  {
+    "id": "M5",
+    "description": "Transfer credits one extra unit",
+    "lean_accepted": false,
+    "lean_caught": true,
+    "lean_error": "/tmp/tmp8fnm15lx/Basic.lean:71:4: error: type mismatch",
+    "lean_seconds": 0.6,
+    "python_all_passed": false,
+    "python_caught": true,
+    "python_failed_tests": [
+      "test_unit_transfer",
+      "test_prop_transfer_conserves"
+    ],
+    "python_summary": "2 failed, 6 passed in 3.91s",
+    "python_seconds": 4.4
+  }
+]

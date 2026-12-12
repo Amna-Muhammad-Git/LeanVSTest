@@ -1,0 +1,14 @@
+# Lean build output
+.lake/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+
+# OS
+.DS_Store
+Thumbs.db
